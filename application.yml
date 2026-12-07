@@ -13,8 +13,8 @@ spec:
     path: .
     targetRevision: HEAD
   syncPolicy:
-    automated:  {}
+    automated:  
       # prune: true
-      # selfHeal: true
+      selfHeal: true
     syncOptions:
       - CreateNamespace=true       
